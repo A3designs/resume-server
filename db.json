@@ -1,0 +1,165 @@
+{
+  "resumes": [
+    {
+      "fullName": "Arjun M Das",
+      "location": "Kochi, Kerala",
+      "job": "Machine Learning Engineer",
+      "email": "arjun@gmail.com",
+      "phone": "9876543210",
+      "linkedin": "linkedin.com/in/arjunnair",
+      "github": "github.com/arjunnair",
+      "degree": "BCA",
+      "college": "St. Albert's College",
+      "year": "2024",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Python",
+        "Data Visualization",
+        "Power BI",
+        "Tableau",
+        "Data Cleaning",
+        "Statistical Analysis",
+        "Pandas",
+        "NumPy",
+        "robotics"
+      ],
+      "summary": "Detail-oriented data analyst skilled in collecting, analyzing, and interpreting complex datasets to support business decisions. Experienced in data visualization and reporting tools.",
+      "id": 2
+    },
+    {
+      "fullName": "Amal Anandh",
+      "location": "RedhiNagapuram",
+      "job": "UI/UX Designer",
+      "email": "anandh@gmail.com",
+      "phone": "6352784565",
+      "linkedin": "anandh-linkedin",
+      "github": "anandh-git",
+      "degree": "BSC CS",
+      "college": "Kollam",
+      "year": "2025",
+      "skills": [
+        "Figma",
+        "Adobe XD",
+        "Wireframing",
+        "Prototyping",
+        "User Research",
+        "Usability Testing",
+        "Interaction Design",
+        "Design Systems",
+        "Typography",
+        "Color Theory"
+      ],
+      "summary": "UI/UX designer focused on creating intuitive and visually appealing user experiences. Skilled in wireframing, prototyping, and user-centered design to improve product usability.",
+      "id": 3
+    },
+    {
+      "fullName": "Anurag Khashab",
+      "location": "Kollam",
+      "job": "Node.js Developer",
+      "email": "anurag12@gmail.com",
+      "phone": "8045362456",
+      "linkedin": "anurag-khashab/linkedin.com",
+      "github": "github.com/anurag",
+      "degree": "BSc Computer Science",
+      "college": "MG University",
+      "year": "2023",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "MongoDB",
+        "Authentication",
+        "Middleware",
+        "Server Side Logic",
+        "API Security",
+        "Database Integration",
+        "Git"
+      ],
+      "summary": "Node.js developer experienced in building scalable backend services and REST APIs. Skilled in server-side development, database integration, and performance optimization.",
+      "id": 4
+    },
+    {
+      "fullName": "Amarnadh T.K",
+      "location": "Trivandrum",
+      "job": "React Developer",
+      "email": "amar34@nadhgmail.com",
+      "phone": "9936287053",
+      "linkedin": "linked-in.com/amarnadhtk563",
+      "github": "github.com/amarnadh",
+      "degree": "Computer Science",
+      "college": "Amal Jyothi Engeeneering College Kanjirappally",
+      "year": "2025",
+      "skills": [
+        "React",
+        "JavaScript",
+        "JSX",
+        "React Hooks",
+        "Redux",
+        "Component Lifecycle",
+        "API Integration",
+        "State Management",
+        "HTML",
+        "CSS"
+      ],
+      "summary": "React developer with strong knowledge of component-based architecture, React hooks, and state management. Experienced in building fast, dynamic, and responsive web applications.",
+      "id": 5
+    },
+    {
+      "fullName": "Ayisha Fathoomi",
+      "location": "Malappuram",
+      "job": "DevOps Engineer",
+      "email": "aayish@gmail.com",
+      "phone": "7306534458",
+      "linkedin": "linked-in.com/aayish",
+      "github": "gituhub.com/aayish",
+      "degree": "BCA",
+      "college": "Marian College Kuttikanam",
+      "year": "2026",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "AWS",
+        "Linux",
+        "Jenkins",
+        "Terraform",
+        "Git",
+        "Monitoring",
+        "Infrastructure as Code"
+      ],
+      "summary": "DevOps engineer experienced in automating deployment pipelines, managing cloud infrastructure, and improving software delivery processes through CI/CD practices.",
+      "id": 6
+    }
+  ],
+  "downloads": [
+    {
+      "timeStamp": "11/27/2026,11:38:07 AM",
+      "resumeImg": "https://res.cloudinary.com/kz4iiwrl/image/upload/v1795759686/vlkbyayci901ezgz9haa.png",
+      "resumeId": 2,
+      "jobRole": "Data Analyst",
+      "id": 1
+    },
+    {
+      "timeStamp": "11/27/2026,11:42:57 AM",
+      "resumeImg": "https://res.cloudinary.com/kz4iiwrl/image/upload/v1795759976/wvolrphp3tt1fbew0yva.png",
+      "resumeId": 4,
+      "jobRole": "Node.js Developer",
+      "id": 2
+    },
+    {
+      "timeStamp": "11/28/2026,10:21:19 AM",
+      "resumeImg": "https://res.cloudinary.com/kz4iiwrl/image/upload/v1795841478/ujtj16fxjjv7fnreu0el.png",
+      "resumeId": 6,
+      "jobRole": "DevOps Engineer",
+      "id": 3
+    },
+    {
+      "timeStamp": "11/28/2026,10:21:48 AM",
+      "resumeImg": "https://res.cloudinary.com/kz4iiwrl/image/upload/v1795841507/yfakuqo6i1wvyy7yhx1u.png",
+      "resumeId": 2,
+      "jobRole": "Data Analyst",
+      "id": 4
+    }
+  ]
+}
